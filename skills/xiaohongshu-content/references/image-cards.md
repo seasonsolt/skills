@@ -34,7 +34,7 @@
 
 ## 三、`build_cards.py` v2 与 6+1 主题系统
 
-仓库内置零依赖（纯 Python 3 stdlib + 无头 Chrome/Chromium）数据驱动渲染器 `assets/card-template/build_cards.py`，**不要再为每篇笔记从零复制改写渲染脚本**。
+本 skill 内置零依赖（纯 Python 3 stdlib + 无头 Chrome/Chromium）数据驱动渲染器 `assets/card-template/build_cards.py`，**不要再为每篇笔记从零复制改写渲染脚本**。
 
 ### 1. 标准命令
 
@@ -61,7 +61,7 @@ python3 assets/card-template/build_cards.py \
 ```json
 {
   "theme": "editorial",
-  "badge": "寻 e-acc.ai · 手搓skill #1",
+  "badge": "你的署名 · 你的系列 #1",
   "width": 1080,
   "height": 1440,
   "scale": 2,
@@ -100,7 +100,7 @@ python3 assets/card-template/build_cards.py \
 | **`paper`** | 浅米纸面 + 左上大引号 + 大留白 | 轻教程、清单、个人洞察、语录 |
 | **`mechanical-manuscript`** | 原创旧纸机械手稿（`assets/card-themes/mechanical-manuscript/`） | 精密机制/原理科普；无本地大图底图时 `build_cards.py` 自动平滑降级为 CSS 仿古纸 |
 
-> **🔴 卡面品牌署名硬红线**：所有卡片页脚/角标（`badge`）必须写作者真实账号署名（例如 **`寻 e-acc.ai`**，使用者替换为自己的账号名）。**任何卡片、角标、页脚中严禁出现 `丹青` / `danqing`**（`danqing` 仅为仓库名，绝不上画面；`scripts/note_lint.py` 会以 `E_BRAND_SIGNATURE` 硬拦截）。
+> **🔴 卡面品牌署名硬红线**：所有卡片页脚/角标（`badge`）必须写作者真实账号署名（例如 **`你的署名 · 你的系列 #1`**，替换为自己的账号名）。**任何卡片、角标、页脚中严禁出现 `丹青` / `danqing`**（`danqing` 仅为仓库名，绝不上画面；`scripts/note_lint.py` 会以 `E_BRAND_SIGNATURE` 硬拦截）。
 
 ---
 
@@ -154,5 +154,5 @@ P1 是信息流与搜索结果页的点击开关（封面点击率跌破 15% 必
 - **真实性与出处**：转载/提炼他人演讲或仓库内容必须在卡片收尾页和正文标明出处与原链接；卡片上的举例与用法必须真实，不编造“亲测”。
 - **完成判据**：
   1. `note.md` 的 `# 视觉与制作` 包含 `theme` 选择理由与 `## infographic_check` 记录。
-  2. 全套 `P1-*.png … Pn-*.png` 已落盘 `posts/<slug>/cards/`，`qa.json` 显示 `failed == 0`（全部 1080×1440、无溢出、无角标重叠），且卡片中零 `丹青` 字样（写作者真实账号署名，例如 `寻 e-acc.ai`）。
+  2. 全套 `P1-*.png … Pn-*.png` 已落盘 `posts/<slug>/cards/`，`qa.json` 显示 `failed == 0`（全部 1080×1440、无溢出、无角标重叠），且卡片中零 `丹青` 字样（写作者真实账号署名，例如 `你的账号名`）。
   3. 已通过 `contact_sheet.png` 整体复核断行、留白与顺序；涉及品牌/产品/人物新闻的 P1 已通过 `P1-*-title-off.png` 去标题识别测试。

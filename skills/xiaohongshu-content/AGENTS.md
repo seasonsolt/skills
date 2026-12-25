@@ -1,14 +1,14 @@
 # AGENTS.md — 丹青 v2 · 小红书 AI 写作与多模态工程操作系统
 
-本仓库把小红书「从账号诊断、利他选题、多模态制作到确定性预检与发布复盘」的方法论固化成一套可复用的 agent skill 与纯标准库工程工具链。
-**任何 AI 写作/编码 agent（Claude Code、Codex、Antigravity、Cursor、Windsurf…）做本仓库相关的活，都应遵循本文件。**
+本 skill 把小红书「从账号诊断、利他选题、多模态制作到确定性预检与发布复盘」的方法论固化成一套可复用的创作规范与纯标准库工程工具链。
+**任何 AI 写作/编码 agent（Claude Code、Codex、Antigravity、Cursor、Windsurf…）使用本 skill 做小红书创作或维护本目录工具链时，都应遵循本文件。**
 
 ---
 
 ## 一、入口与核心链路（S0 → S7）
 
-- **核心编排 skill**：[`SKILL.md`](SKILL.md) + 同目录 14 份 `references/*.md`
-- **协同 skill**：同发行包内的 [`../humanizer-zh/SKILL.md`](../humanizer-zh/SKILL.md)（去 AI 味精修，vendored MIT）；`rn-motion-director` 为可选协同动效导演元技能（供演示视频与互动 Demo 使用；未安装时可直接按 [`references/video-demo.md`](references/video-demo.md) 内置门禁执行）
+- **核心编排 skill**：[`SKILL.md`](SKILL.md) + 同目录 14 份 `references/*.md`（所有 `scripts/...`、`assets/...`、`examples/...` 路径均从本目录 `<skill-root>` 解析，不假设用户 CWD 位于本目录）
+- **协同 skill**：同发行包同级目录的 [`../humanizer-zh/SKILL.md`](../humanizer-zh/SKILL.md)（去 AI 味精修，vendored MIT；单独复制本 skill 时建议一并复制，或直接按 [`references/去AI味-工具与提示词.md`](references/去AI味-工具与提示词.md) 精修）与 [`../rn-motion-director/SKILL.md`](../rn-motion-director/SKILL.md)（动效导演元技能，供演示视频与互动 Demo 使用；未一并安装时可直接按 [`references/video-demo.md`](references/video-demo.md) 内置门禁执行）
 - **术语定义**：[`CONTEXT.md`](CONTEXT.md)；**标准归档模板**：[`examples/note.template.md`](examples/note.template.md) 与黄金样例 [`examples/note.v2-sample.md`](examples/note.v2-sample.md)
 
 **做任何小红书任务，先读 `SKILL.md`，按 S0 → S7 链路推进（可按需切入任意阶段）：**
@@ -16,7 +16,7 @@
 **S0 诊断定位 → S1 利他价值与非共识拆解 → S2 三模态路由 → S3 双引擎文案与三槽位钩子 → S4 确定性预检 → S5 快速原型与质检 → S6 入稿 → S7 发布、置顶与复盘**
 
 - **先价值，后形态**：创作任务默认从 **S1** 开始（合规 + 时间词删除测试 + `想要/想做` 双冲动门禁 + 现成交付物盘点 + 双源核验），再进入 **S2 三模态路由**：**`图片笔记`** / **`演示视频与互动Demo`** / **`长文`**。
-- **私有打法优先**：若本仓存在 `posts/PLAYBOOK.md`，每次开工先读它，优先级高于通用直觉。
+- **私有打法优先**：若用户工作区存在 `posts/PLAYBOOK.md`，每次开工先读它，优先级高于通用直觉。
 
 ---
 
@@ -74,4 +74,4 @@
 
 - 默认在分支上改；`.env` 永不提交，`posts/` 绝不进任何公开仓库；commit 说明用中文、讲清价值。
 - `../humanizer-zh/` 为 vendored（op7418/Humanizer-zh，MIT），保留其 LICENSE 与出处。
-- 本目录是 **[seasonsolt/skills](https://github.com/seasonsolt/skills)** 中可直接安装、测试与贡献的公开发行源码，自包含 `SKILL.md`、14 份 `references/`、`scripts/`（`note_lint.py`、`build_article.py`）、`assets/card-template/`、`examples/`、`AGENTS.md` 与 `CONTEXT.md`；提交改进时请保持各目录及 `../humanizer-zh/` 的相对路径自洽，`posts/`、`.env`、`assets/card-themes/` 等私人或大体积资产永不外发。
+- 本目录是 **[seasonsolt/skills](https://github.com/seasonsolt/skills)** 中可直接安装、测试与贡献的公开发行源码，自包含 `SKILL.md`、14 份 `references/`、`scripts/`（`note_lint.py`、`build_article.py`）、`assets/card-template/`、`examples/`、`tests/`、`AGENTS.md` 与 `CONTEXT.md`；提交改进时请保持各目录及 `../humanizer-zh/`、`../rn-motion-director/` 的相对路径自洽，`posts/`、`.env`、`assets/card-themes/` 等私人或大体积资产永不外发。

@@ -1,7 +1,7 @@
 {
   "name": "seasonsolt-skills",
-  "version": "0.1.0",
-  "description": "A tested collection of Codex skills for writing, knowledge work, and software engineering.",
+  "version": "0.2.0",
+  "description": "A verified collection of 7 agent skills for writing, Xiaohongshu multimodal creation, motion-first video direction, Chinese prose humanization, daily reporting, Java unit test hardening, and DDD domain wikis.",
   "author": {
     "name": "seasonsolt",
     "url": "https://github.com/seasonsolt"
@@ -11,17 +11,21 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Seasonsolt Skills",
-    "shortDescription": "Practical skills for writing, knowledge work, and engineering.",
-    "longDescription": "A focused collection of reusable Codex skills with real workflows and validation evidence.",
+    "shortDescription": "7 verified skills for creation, work, and engineering.",
+    "longDescription": "A curated, portable collection of 7 installable skills covering Writing Skill training (v2.1 Ego -> Super-Ego), Xiaohongshu v2 multimodal engineering, Chinese AI-trace humanization, motion-first video direction, daily session reporting, Java/Maven behavioral test hardening, and evidence-backed DDD domain wikis.",
     "developerName": "seasonsolt",
     "category": "Productivity",
     "capabilities": [
-      "Writing",
-      "Knowledge work",
-      "Software engineering"
+      "Writing & editing",
+      "Xiaohongshu multimodal publishing",
+      "Motion-first video direction",
+      "Daily work reporting",
+      "Software engineering & testing"
     ],
     "defaultPrompt": [
       "Use $writing-skill-trainer to learn a reusable Writing Skill from my samples.",
+      "Use $xiaohongshu-content to plan, lint, and package a Xiaohongshu note.",
+      "Use $rn-motion-director to design a motion-first animated video instead of slides.",
       "Use $write-daily-report to turn today's work sessions into a concise daily report.",
       "Use $java-unit-test-hardening to build a behavioral test safety net for this Java project."
     ]

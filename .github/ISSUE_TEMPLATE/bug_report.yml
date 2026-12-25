@@ -29,7 +29,7 @@ body:
     id: evidence
     attributes:
       label: 环境与验证证据
-      description: 操作系统、Codex 表面、commit、依赖版本、错误输出或失败测试。请脱敏。
+      description: 操作系统、客户端与表面（Codex / Claude Code / Antigravity / 其他）、commit、依赖版本、错误输出或失败测试。请脱敏。
     validations:
       required: true
   - type: checkboxes

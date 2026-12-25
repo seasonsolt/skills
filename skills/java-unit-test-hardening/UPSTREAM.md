@@ -1,10 +1,10 @@
 # 来源与公共化说明
 
-本 skill 提取自 [`xjjk/ai-workspace` 的 `feature-20260714-ut-hardening-entry` 分支](https://cnb.cool/xjjk/ai-workspace/-/tree/feature-20260714-ut-hardening-entry)：
+本 skill 从内部私有仓库提取（原始提交 SHA 保留，原分支 `feature-20260714-ut-hardening-entry`），对外再分发授权状态见根目录 [`THIRD_PARTY_NOTICES.md`](../../THIRD_PARTY_NOTICES.md)：
 
 - 来源 commit：`eda5687bff1a5b2199a14fc59a643897e9741142`
 - 来源路径：`.codex/skills/dev-service-unit-test-harden-from-backlog/`
-- 来源 commit 作者：`zhangxun <zhangxun@xjjk.com>`
+- 来源仓库与作者邮箱：已按公开仓库脱敏规范隐去内部托管地址与公司邮箱
 
 公共版本保留原始 campaign journal、写域边界、生产修复授权、Maven 测试策略、schema 来源约束、缺陷刻画和证据校验，并做了以下适配：
 

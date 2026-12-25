@@ -16,7 +16,7 @@
 
 ## 二、动效导演交接：`rn-motion-director`（拒绝 PPT 幻灯片视频）
 
-只要视频包含动效解说、UI 演进、概念可视化或代码渲染片段，制作前应联动可选协同技能 `rn-motion-director`（若当前工作区已安装，读取其 `SKILL.md`、`references/motion-grammar.md` 与 `references/anti-ppt-gate.md`；未安装时直接严格执行下方三项核心门禁）：
+只要视频包含动效解说、UI 演进、概念可视化或代码渲染片段，制作前应联动同级协同技能 [`../rn-motion-director/SKILL.md`](../../rn-motion-director/SKILL.md)（一并读取其 `references/motion-grammar.md` 与 `references/anti-ppt-gate.md`；若单独复制本 skill 未一并安装，则直接严格执行下方三项核心门禁）：
 
 1. **Motion Thesis（一句话运动命题）**：先写出整条视频怎么“动”，不从“第 1 页、第 2 页”出发：
    > `This video moves by showing <visual metaphor> transforming from <start state> to <end state>, proving <core claim>.`
@@ -125,6 +125,6 @@ ffmpeg -y -i output/final.mp4 \
 - **Frontmatter 必填对齐**：`format: 演示视频与互动Demo`、`cards: 0`、`theme: null`、`campaign: "#TECHIRL #Demo @科技薯"`（或 `null`）、`deliverable` 如实标明 `ready: true/false`。
 - **槽位 1（`## 标题与开头`）**：标题 ≤ 20 字；视频前 3 秒 + `# 正文` 前 2 行同步交代成品亮点与低门槛获得感。
 - **槽位 2（`## 正文结尾钩子`）**：`# 正文` + 标签合计硬上限 **≤ 1000 字**（按 ≤ 950 字规划）；收口落到“想加什么功能 / 你平时卡在哪步”的接话空间（[`接话空间.md`](接话空间.md)）与合规软/硬钩子（[`hook-packaging.md`](hook-packaging.md)）。
-- **槽位 3（`## 评论区置顶文案`）**：透明贴出小工具体验入口、开源仓库、核心提示词片段或开放反馈征集；**严禁出现 `先关注`、`先 guan zhu`、`关柱`、`关注才发`、`私信领资料` 等违规诱导词**。
+- **槽位 3（`## 评论区置顶文案`）**：透明贴出 RED Skill 原生组件 / 小红书小工具入口、核心提示词片段或开放反馈征集；**严禁出现 `先关注`、`先 guan zhu`、`关柱`、`关注才发`、`私信领资料` 等违规诱导词，也严禁放原始外链或导流去 GitHub/Gitee 搜索下载（`E_COMPLIANCE_OFFPLATFORM`）**。
 - **`# 视觉与制作` 归档必备**：记录 Motion Thesis、3 拍/Beat Graph、Anti-PPT 检查结果、隐私脱敏核对、商业 IP 合规核对、成片规格（分辨率/帧率/时长/`-14 LUFS`）及 `qc/contact_sheet.png` 路径。
 - **S4 硬门禁**：进浏览器建草稿前必须先通过 `python3 scripts/note_lint.py posts/<slug>/note.md`（退出码 `0`），再转入 [`draft.md`](draft.md) 与 [`publish.md`](publish.md)。

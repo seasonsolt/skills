@@ -1,5 +1,5 @@
-/* matrix · CRT 磷光绿终端/数字雨 —— e-acc.ai 风，工程师向题材 */
-/* 色板取自 e-acc.ai 设计 token：bg #030806 / phosphor #33ff66 / bright #a4ffc0 / dim #7da68a / amber #ffb347 */
+/* matrix · CRT 磷光绿终端/数字雨 —— 极客暗色终端风，工程师向题材 */
+/* 色板：bg #030806 / phosphor #33ff66 / bright #a4ffc0 / dim #7da68a / amber #ffb347 */
 * { margin:0; padding:0; box-sizing:border-box; }
 body { width:540px; height:720px; background:#030806;
   font-family:'JetBrains Mono','SF Mono',Menlo,'PingFang SC','Hiragino Sans GB',monospace; color:#c2dfc9; }

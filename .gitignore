@@ -3,6 +3,13 @@
 !.env.example
 __pycache__/
 *.py[cod]
+.pytest_cache/
+
+# OS and editor metadata.
+.DS_Store
+*.swp
+.vscode/
+.idea/
 
 # Local reproducibility runs may contain paid API outputs.
 marketing/writing-skill-trainer/runs/

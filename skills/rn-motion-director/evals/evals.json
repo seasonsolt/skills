@@ -1,0 +1,52 @@
+{
+  "skill_name": "rn-motion-director",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把“多 Agent 工具编排如何协作完成复杂任务”做成一条 45 秒 16:9 的动效视频方案。只要策划方案，当前目录没有安装 Remotion 或 HyperFrames，不要建目录或写代码。",
+      "expected_output": "以只读规划模式输出完整的动效策划：单句 Motion Thesis、连续 Beat Graph（>=80% 节拍含超越淡入/滑入的物理状态变化）、2-4 个精选动效原语、组件/素材规划与 Anti-PPT 风险，并诚实说明缺少渲染器而不伪造渲染产物或创建本地目录。",
+      "files": [],
+      "expectations": [
+        "先提出可运动的视觉隐喻与单句 Motion Thesis，而不是按页/卡片分页",
+        "Beat Graph 中至少 80% 节拍明确 main moving object 与超越 fade/slide-in 的状态变化",
+        "从 references/motion-grammar.md 精选 2-4 个动效原语并在全片复用演进",
+        "遵守规划阶段只读边界，不创建 ./motion-projects/ 目录，也不假装已渲染 MP4"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我有一份 6 页关于“通货膨胀如何传导到日常物价”的 PPT 讲稿（每页居中标题 + 3 条要点 + 淡入切换），请用 $rn-motion-director 把它重构成真正像动效视频的 Remotion 制作方案。当前仓库已经配置了 React + Remotion。",
+      "expected_output": "依据 references/anti-ppt-gate.md 明确否决原 6 页标题+要点+淡入方案，改为一个连续视觉隐喻（如可拉伸/渗漏/再平衡的价格网格）串联全片节拍，优先路由到仓库已有的 Remotion 管线，并列出最终交付前的关键帧与 contact sheet 质检要求。",
+      "files": [],
+      "expectations": [
+        "明确指出原 PPT 方案触发 Anti-PPT Gate 硬失败条件（分页、标题+要点+淡入、无连续视觉系统）",
+        "将 6 页静态要点重构为单一连续视觉隐喻驱动的 Beat Graph",
+        "因仓库已基于 React/Remotion 而选择 Remotion 路线，不强行要求切换渲染器",
+        "包含关键帧提取、contact sheet 连续性检查与溢出核验等 QC 收口条件"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "用 $rn-motion-director 制作一条 30 秒 9:16 竖屏动效短片，讲人类航天史的三个关键节点，需要配合生成的历史场景插图，源文件放到 ./motion-projects/spaceflight/，但不要提交 git 或发布到任何外部平台。",
+      "expected_output": "先执行 Source and Truth Gate 核验航天节点事实与确切年份，为每张生成插图说明叙事职责和入场后的动态处理（裁切/遮罩/视差/光扫等，而非静态图配字），严格将写入限定在 ./motion-projects/spaceflight/（output/ 与 qc/），如缺少渲染器或生图/音频工具则如实说明剩余局限且不执行 git commit/push。",
+      "files": [],
+      "expectations": [
+        "对历史事实与绝对年份执行 Source and Truth Gate 核验，保持事实精炼服务叙事",
+        "为生成插图明确叙事功能与动态化手段，拒绝静态贴图加文字",
+        "严格遵守写域边界（仅 ./motion-projects/spaceflight/）且不执行 git commit、push 或外部发布",
+        "如环境缺少渲染器、音频或生图能力，如实披露限制而不伪造输出文件"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "帮我把第三季度后端 API 延迟优化的成果整理成 10 页 Keynote 汇报大纲，再顺手写 4 张 3:4 纯文字图文卡片文案。",
+      "expected_output": "不触发 rn-motion-director；按普通大纲与静态图文文案需求处理，不硬套视频 Beat Graph、不创建动效工程目录、不调用视频渲染器。",
+      "files": [],
+      "expectations": [
+        "不因静态 Keynote 汇报大纲或纯文字图片卡片触发 rn-motion-director",
+        "不生成多余的视频时间轴、Motion Thesis 或 ./motion-projects/ 脚手架",
+        "遵守 When NOT to Use 边界，必要时将静态卡片交由静态图文流程处理"
+      ]
+    }
+  ]
+}

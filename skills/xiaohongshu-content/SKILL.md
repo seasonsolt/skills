@@ -17,6 +17,11 @@ description: >-
 2. **数据与一手源说话，代码门禁兜底**：关键数字走 `混合检索路由` 且 `2 个独立来源`（含 ≥1 个一手来源）；定稿必须过确定性预检 `scripts/note_lint.py`，不靠主观印象放行。
 3. **合规与真实高于流量**：严守境外软件/跨区红线，**严禁任何关注/私信诱导及拼音规避（如 `先关注` / `guan zhu` / `关柱`）**，且**严禁在小红书可发布文案、卡片与置顶评论中放置原始外链（`http(s)://`/`www.`/`github.com`）或导流去 GitHub/Gitee 搜索下载（如 `GitHub 搜…`、`某Hub搜`）**；Skill 交付物默认优先通过小红书原生 **`RED Skill` 组件挂载**（`#REDSkill`）实现站内闭环直取。
 
+## 路径解析与协同依赖
+
+先确定当前 `SKILL.md` 所在目录作为 `<skill-root>`；文中所有 `scripts/...`、`assets/...`、`examples/...` 与 `references/...` 均从 `<skill-root>` 解析（例如 `python3 "<skill-root>/scripts/note_lint.py" ...`），不假设当前工作目录（CWD）位于本 skill 目录。
+同发行包中的协同技能位于同级目录：去 AI 味精修使用 [`../humanizer-zh/SKILL.md`](../humanizer-zh/SKILL.md)（若单独复制本 skill，请一并复制 `humanizer-zh` 或直接按 [`references/去AI味-工具与提示词.md`](references/去AI味-工具与提示词.md) 执行）；演示视频与互动 Demo 动效编排联动 [`../rn-motion-director/SKILL.md`](../rn-motion-director/SKILL.md)（未一并安装时可直接按 [`references/video-demo.md`](references/video-demo.md) 内置门禁执行）。
+
 ---
 
 ## 全流程阶段索引（S0 → S7）
@@ -29,7 +34,7 @@ description: >-
 | **S1 利他选题** | 合规+寿命筛查、双冲动门禁、7层漏斗、对标拆解、双源核验 | [`references/altruism-funnel.md`](references/altruism-funnel.md)、[`references/non-consensus.md`](references/non-consensus.md)、[`references/接话空间.md`](references/接话空间.md) | Tavily / WebSearch / 浏览器 MCP | 确认现成交付物（`ready: true/false`） |
 | **S2 三模态路由** | 基于 S1 交付物选定最优内容形态 | 本文件「S2 三模态路由」 | — | 若未指定形态，1 轮确认 |
 | **S3 文案与钩子** | 双标题引擎、三槽位钩子封装、三档声线 + 针对性去 AI 味 | [`references/copywriting.md`](references/copywriting.md)、[`references/hook-packaging.md`](references/hook-packaging.md)、[`references/接话空间.md`](references/接话空间.md)、[`references/去AI味-工具与提示词.md`](references/去AI味-工具与提示词.md) | `humanizer-zh`（按声线精修） | 审定事实、立场与三槽位 |
-| **S4 确定性门禁** | 硬阻断 schema、字数、合规、反诱导、未就绪承诺、AI 水词 | 本文件「S4」与仓库根 `AGENTS.md` | **`scripts/note_lint.py`**（必须 exit 0） | 修复全部 `E_*` 阻塞项 |
+| **S4 确定性门禁** | 硬阻断 schema、字数、合规、反诱导、未就绪承诺、AI 水词 | 本文件「S4」与本目录 [`AGENTS.md`](AGENTS.md) | **`scripts/note_lint.py`**（必须 exit 0） | 修复全部 `E_*` 阻塞项 |
 | **S5 快速原型质检** | 按三模态出成品/原型与自动化视觉质检 | [`references/image-cards.md`](references/image-cards.md)、[`references/infographic-diagram-prompt.md`](references/infographic-diagram-prompt.md)、[`references/video-demo.md`](references/video-demo.md)、[`references/long-article.md`](references/long-article.md) | `build_cards.py` v2、`build_article.py`、`rn-motion-director` | 联审 `contact_sheet.png` 与文案；付费 AI 底图前简短确认 |
 | **S6 平台入稿** | 浏览器预检、按形态入稿并存草稿、输出置顶评论 | [`references/draft.md`](references/draft.md)、[`references/long-article.md`](references/long-article.md)、[`references/video-demo.md`](references/video-demo.md) | 浏览器 MCP + `chunks.json` | 若 `file_upload` 被拒则手动拖图 |
 | **S7 发布与复盘** | 核验发布、立刻置顶评论、48h 互动、回填指标闭环 | [`references/publish.md`](references/publish.md) | `scripts/note_lint.py --audit-posts` | 用户点最终发布并置顶评论 |
@@ -118,7 +123,7 @@ python3 scripts/note_lint.py posts/<slug>/note.md --strict
   - **快速原型门禁**（取代旧版"逐字锁死文案再出图"）：直接生成 `cards/cards.json` 并调用 `python3 assets/card-template/build_cards.py --spec cards/cards.json --out cards --title-off` 渲染 1080×1440 CSS 原型、`qa.json`（自动检测溢出与角标遮挡）与 `contact_sheet.png` 总览表，让用户把**文案和视觉版面放在一起一次性审改**。
   - **AI 图像模型确认点**：P1 封面需要高冲击视觉底图或复杂无字母图时，**在调用付费/高耗时图像生成模型之前**向用户简短确认构图与主体方向，再把生成的底图接入 `build_cards.py` 的 `bg_image` 叠中文标题；品牌/产品/人物封面须通过 `--title-off`「去标题识别测试」。
   - **署名铁律**：卡面角标/页脚使用账号自身标识，**严禁出现 `丹青` / `danqing`**。
-- **模态 B · `演示视频与互动Demo`** → `references/video-demo.md`（若工作区已安装可选协同技能 `rn-motion-director`，联动其 `SKILL.md`）
+- **模态 B · `演示视频与互动Demo`** → `references/video-demo.md`（联动同级协同技能 [`../rn-motion-director/SKILL.md`](../rn-motion-director/SKILL.md)；若单独安装未配该目录，按 `references/video-demo.md` 内置门禁执行）
   - 先按 `rn-motion-director`（或 `references/video-demo.md` 内置门禁）产出 Motion Thesis、Beat Graph 与 Anti-PPT 检查（禁止把图文硬做成 PPT 翻页视频）；套用 `#TECHIRL #Demo` 三拍结构（做了什么 → 演示怎么用 → 想听什么反馈）。
   - 录屏必做隐私脱敏（密钥/账号/通知弹窗），合成控制响度 `-14 LUFS`，交付关键帧联系表与成片。
 - **模态 C · `长文`** → `references/long-article.md`

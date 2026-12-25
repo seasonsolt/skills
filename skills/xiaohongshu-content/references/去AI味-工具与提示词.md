@@ -103,7 +103,7 @@
 | 项目 / 工具 | 定位 | 在 Danqing v2 中的角色 |
 |---|---|---|
 | [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 24 项 AI 痕迹 + 50 分维度 | **已随同发行包提供** `../humanizer-zh/`，S3 精修主力 |
-| `scripts/note_lint.py` | 本仓纯 Python stdlib 确定性检查器 | **S4 强制客观门禁**（零外部依赖，取代未内置的外部脚本） |
+| `scripts/note_lint.py` | 本 skill 内置纯 Python stdlib 确定性检查器 | **S4 强制客观门禁**（零外部依赖，取代未内置的外部脚本） |
 | [blader/humanizer](https://github.com/blader/humanizer) | 上游原版（终审 pass + 声音校准 + no-fabrication） | 方法论吸收至本文件第一步与第三步 |
 | [shyuan/writing-humanizer](https://github.com/shyuan/writing-humanizer) | 中文论说文模式 25–31 | 已内化为上方第二节核对表，其中 #26 已接入 `note_lint.py` |
 | [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) | 材料五件套 + 段段推进思路 | 写作思路参考（**不再要求**拉取其外部 `check_prose.py`） |

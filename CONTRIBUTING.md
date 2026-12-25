@@ -15,7 +15,7 @@
 - 只有你拥有版权、得到明确授权或许可证允许再分发的内容才能提交。不要复制“网上可见但未授权”的 prompt、文档、样本或输出。
 - 修改 Vendored 内容时保留其版权和许可证，并说明补丁是否需要回馈上游。
 - benchmark、示例和训练材料需记录来源、许可与必要归属；生成内容不能冒充原作者。
-- 根许可证目前待确认。提交实质性新内容前，可先开 issue 确认预期许可；独立许可证内容继续遵循其自身条款。
+- 根许可证为 MIT（见 [`LICENSE`](LICENSE)），覆盖仓库根文档/脚本及 5 个 First-party skill；Vendored 内容（如 `skills/humanizer-zh/`）继续遵循其上游条款，`skills/java-unit-test-hardening/` 明确排除在根 MIT 范围之外（详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)）。向根 MIT 范围提交贡献默认按 MIT 许可；涉及排除项或新增第三方许可时请在 PR 中明确说明。
 
 ## 隐私与安全
 

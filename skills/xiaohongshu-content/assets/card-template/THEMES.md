@@ -37,7 +37,7 @@
 | `mechanical-manuscript` | 旧纸技术手稿 + 机械剖面底图 + 宋体/黑体混排（公开瘦身镜像下自动降级为纯 CSS 仿古手稿） | 锈红 #a43c22 / 淡锈底 | 精密机械剖面、活字排版机、墨蓝线稿、旧纸留白；本地仓库自动加载 `assets/card-themes/mechanical-manuscript/`，精简分发包自动启用纯 CSS 降级 |
 
 色板出处：`editorial` 取自 Apple / Swiss 现代技术编辑规范（#ffffff / #f5f5f7 / #1d1d1f / #6e6e73 / #0071e3 / #e6f0ff）；
-`matrix` 取自 e-acc.ai 的设计 token（#030806 / #33ff66 / #a4ffc0 / #ffb347），灵感黑客帝国数字雨；
+`matrix` 采用高对比 CRT 磷光绿暗色终端色板（#030806 / #33ff66 / #a4ffc0 / #ffb347），灵感来自黑客帝国数字雨；
 `vintage` 取自 2026-07/08 系列卡实测视觉（#f2e5c8 / #142624 / #b33a24）；
 `mechanical-manuscript` 取自 `assets/card-themes/mechanical-manuscript/` 原创手稿资产（#e9d8b6 / #182523 / #a43c22）。
 

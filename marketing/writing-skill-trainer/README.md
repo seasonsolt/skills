@@ -6,6 +6,9 @@
 
 </div>
 
+> [!NOTE]
+> 本次 `2026-08-12` DeepSeek 基准实验评测的是 **Writing Skill Trainer v1**（早于当前 [`skills/writing-skill-trainer/`](../../skills/writing-skill-trainer/SKILL.md) 的 v2.1 `Ego -> Super-Ego` 架构升级）。
+
 | 训练后盲评偏好 | 直接生成盲评偏好 | 来源重合警报 | DeepSeek 调用 |
 |---:|---:|---:|---:|
 | **7/9** | **2/9** | **0/18** | **30 calls / 104,300 tokens** |

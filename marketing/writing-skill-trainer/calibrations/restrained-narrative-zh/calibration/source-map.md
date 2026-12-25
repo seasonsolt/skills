@@ -7,7 +7,7 @@
 | 字段 | 值 |
 |---|---|
 | `sample_id` | `sample-a` |
-| 来源 | X 长文，链接见 `reports/evidence-ledger.md` §0 |
+| 来源 | [已脱敏公开 X 长文样本]，登记信息见 [`../reports/evidence-ledger.md`](../reports/evidence-ledger.md) §0 |
 | 题材 | 第一人称自述体虚构叙事（源文自带"纯属虚构"声明） |
 | 长度 | 约 6,800 字，6 个 `---` 分节 |
 | 授权 | 源文声明"不设版权，请随意转发分享" |

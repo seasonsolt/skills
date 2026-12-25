@@ -54,7 +54,7 @@ python3 assets/card-template/build_cards.py \
 ```json
 {
   "theme": "editorial",
-  "badge": "寻 e-acc.ai · 手搓skill #1",
+  "badge": "你的署名 · 你的系列 #1",
   "width": 1080,
   "height": 1440,
   "scale": 2,
