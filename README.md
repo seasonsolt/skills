@@ -19,7 +19,7 @@
 | Skill | 用途 | 来源 | 成熟度 |
 |---|---|---|---|
 | [`writing-skill-trainer`](skills/writing-skill-trainer/) | 从授权写作样本提炼、盲评并迭代可复用 Writing Skill | First-party | Beta |
-| [`xiaohongshu-content`](skills/xiaohongshu-content/) | 小红书诊断、定位、选题、文案、配图、草稿与发布流程 | First-party | Preview |
+| [`xiaohongshu-content`](skills/xiaohongshu-content/) | 小红书「他媒体」利他选题、三模态创作（图片笔记/演示视频与互动Demo/长文）、确定性预检（`note_lint.py`）与入稿发布全流程（v2） | First-party | Preview |
 | [`humanizer-zh`](skills/humanizer-zh/) | 识别 24 类中文 AI 写作痕迹并自然改写 | Vendored | Upstream |
 
 ### Work

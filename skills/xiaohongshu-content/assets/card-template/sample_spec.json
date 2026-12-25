@@ -1,0 +1,35 @@
+{
+  "theme": "editorial",
+  "badge": "寻 e-acc.ai · 手搓skill #1",
+  "width": 1080,
+  "height": 1440,
+  "scale": 2,
+  "cards": [
+    {
+      "id": "P1-cover",
+      "role": "cover",
+      "bg_image": null,
+      "bg_overlay": "linear-gradient(180deg, rgba(251,251,253,0.90) 0%, rgba(251,251,253,0.35) 55%, rgba(251,251,253,0.92) 100%)",
+      "logo_image": null,
+      "kicker": "手搓SKILL · #01",
+      "title": "把重复工作流<br>写成一份<span class='red'>可复用 Skill</span>",
+      "subtitle": "零依赖本地出图 + 自动溢出体检，直接带走整套模板",
+      "footnote": "适用：小红书图文卡 · 教程拆解 · 工具实测"
+    },
+    {
+      "id": "P2-contrast",
+      "role": "content",
+      "html": "<div class='main'><div class='tag'>01 / 先看结构对比</div><h2>为什么图文卡<span class='red'>改两轮就崩</span></h2><div class='body-md'>手工调字号和 AI 生图最大的问题不是不好看，而是 <span class='hl'>换一句话就错位</span>。</div><div class='panel'><div class='row'><span class='strong'>内容与样式分离</span><span class='red'>JSON 驱动</span></div><div class='row'><span class='strong'>溢出与重叠体检</span><span>自动出 qa.json</span></div><div class='row'><span class='strong'>全局一眼过稿</span><span>contact_sheet</span></div></div><div class='grid-2'><div class='panel'><div class='note-sm'>传统改图</div><div class='strong'>每次改字重排 15 分钟</div></div><div class='panel'><div class='note-sm'>模板渲染</div><div class='red'>改完命令 3 秒全出</div></div></div><div class='source'>口径：本地 Chrome 无头渲染实测，零第三方 Python 依赖</div></div>"
+    },
+    {
+      "id": "P3-workflow",
+      "role": "content",
+      "html": "<div class='main'><div class='tag'>02 / 三步落地</div><h2>一条命令完成<span class='red'>原型到质检</span></h2><ul class='list'><li><span class='strong'>写规格</span>：每张卡只放一个结论，按字段填进 <span class='hl'>cards.json</span></li><li><span class='strong'>跑渲染</span>：输出 1080×1440 高清图，一键出 <span class='hl' style='white-space:nowrap'>--title-off</span> 无字封面</li><li><span class='strong'>看体检</span>：核对 <span class='hl'>qa.json</span> 与总览表，零溢出再进入下一步</li></ul><div class='line'></div><div class='note-sm'>先出 CSS 原型和总览表同审文案与版式，构图定稳后再决定是否补 AI 底图。</div></div>"
+    },
+    {
+      "id": "P4-takeaway",
+      "role": "content",
+      "html": "<div class='main'><div class='tag'>03 / 直接带走</div><div class='quote-block'>「好的内容工具不是替你想观点，而是把排版、字数和越界检查变成确定性命令。」</div><div class='decide'>一套结构化规格，7 套主题一键切换，零错字可复现。</div><div class='cta'><span class='strong'>这套模板怎么用？</span><br>评论区告诉我你最常做的笔记题材（工具实测 / 教程清单 / 深度拆解），我按你的场景补一份现成 JSON 示例。</div></div>"
+    }
+  ]
+}
